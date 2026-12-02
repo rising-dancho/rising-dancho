@@ -5,7 +5,7 @@
 - 🎯 mode: "action creates readiness, confidence, momentum, and clarity.. all at once"
 - 🙏 creed: “it is in difficulty, not in ease, that we find ourselves.”
 - 🌊 motivation: "true art is never really finished, only abandoned"
-- 🐢 quotes:
+- 🐢 quotes archive:
 - "train so hard that winning becomes inevitable"
 - "your lack of commitment is an insult to those who believe in you"
 - "most people's limitations are self imposed"
