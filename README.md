@@ -16,6 +16,7 @@
 - "getting old is inevitable, growing up is a choice"
 - "time is going to keep passing, whether you slow down or not"
 - "when someone allows you to see their humanity, have enough humility to remember your own"
+- "you can protect your ability to grow without asking permission from people who repeatedly made you feel that you weren't entitled to grow in the first place."
 - "conflict delayed is conflict multiplied. note it, get it through to the bloody bottom. fix it and move on."
 - "failure and success are on the same road. it's just that failure is an earlier exit"
 - "true winners.. they are built for the battle. they dont find peace and joy in the win. they find what they are looking for in the fight"
