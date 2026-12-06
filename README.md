@@ -24,6 +24,7 @@
 - "excellence is the capacity to take pain in exchange for growth for a long period of time"
 - "adversity is like the gym for the soul.. it hurts, its heavy, but it builds you up"
 - "there is no version of greatness that does not pass through suffering first"
+- "you are not obligated to keep searching for the good in someone at the expense of ignoring the harm they cause."
 - "steamroller: refers to an overwhelming force or person that crushes opposition or forces something through"
 - "your next move is more important than your last mistake"
 - "patterns matter more than isolated incidents"
